@@ -1,6 +1,6 @@
 ---
 name: sigmaos-cairo-dock-maintenance
-description: Maintain SigmaOS-cairo-dock (system): cairo-dock panel applet: position and config model.
+description: "Maintain SigmaOS-cairo-dock (system): cairo-dock panel applet: position and config model."
 ---
 
 # SigmaOS-cairo-dock Maintenance & Parity Skill
