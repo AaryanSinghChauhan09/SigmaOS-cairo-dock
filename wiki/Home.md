@@ -1,6 +1,6 @@
 # SigmaOS-cairo-dock
 
-GitHub description is a placeholder; component scope remains unclassified.
+cairo-dock panel applet: position and config model.
 
 ## Overview
 
