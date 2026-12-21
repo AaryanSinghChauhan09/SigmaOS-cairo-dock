@@ -7,7 +7,7 @@ description = "cairo-dock panel applet: position and config model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-cairo-dock"]
 depends_on = []
 
 [maturity]
