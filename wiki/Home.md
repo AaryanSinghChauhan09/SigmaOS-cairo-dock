@@ -4,7 +4,7 @@ cairo-dock panel applet: position and config model.
 
 ## Overview
 
-`SigmaOS-cairo-dock` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-cairo-dock` — cairo-dock panel applet: position and config model. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
