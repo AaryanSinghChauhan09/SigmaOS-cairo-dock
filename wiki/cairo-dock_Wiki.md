@@ -4,7 +4,7 @@ cairo-dock panel applet: position and config model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-cairo-dock`
 - **Maturity:** Implemented
 - **Language:** rust
 
