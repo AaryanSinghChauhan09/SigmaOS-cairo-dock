@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "cairo-dock panel applet: position and config model."
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
